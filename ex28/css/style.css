@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+
+:root { --ink: #1e2822; --muted: #7e8980; --green: #42634c; --paper: #f9f9f5; --gold: #d6b779; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: "DM Sans", sans-serif; }
+a { color: inherit; }
+.site-header { min-height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e4e8df; }
+.brand { display: flex; align-items: center; gap: 9px; font-size: .67rem; font-weight: 800; letter-spacing: .12em; text-decoration: none; }
+.brand-mark { display: grid; width: 31px; height: 31px; place-items: center; border: 1px solid var(--green); border-radius: 50%; color: var(--green); font-family: Georgia, serif; font-size: .85rem; }
+.brand small { display: block; color: var(--muted); font-size: .47rem; font-weight: 500; letter-spacing: .14em; }
+.header-note { color: #8a9389; font-size: .57rem; font-weight: 700; letter-spacing: .12em; }
+.header-link { padding: 8px 12px; border: 1px solid #dfe3da; color: var(--green); font-size: .68rem; font-weight: 700; text-decoration: none; }
+.header-link span { margin-left: 9px; }
+.intro { padding-top: 45px; padding-bottom: 30px; }
+.eyebrow { margin: 0 0 11px; color: #71856f; font-size: .6rem; font-weight: 800; letter-spacing: .15em; }
+.intro h1 { margin: 0; font-family: "Playfair Display", Georgia, serif; font-size: clamp(2.6rem, 5.5vw, 4.45rem); line-height: 1.03; letter-spacing: -.05em; }
+.intro h1 em { color: #607d60; font-weight: 500; }
+.intro > p:last-child { max-width: 450px; margin: 12px 0 0; color: var(--muted); font-size: .82rem; }
+.gallery-section { padding-bottom: 55px; }
+.gallery-top { display: flex; justify-content: space-between; align-items: center; padding: 11px 0; border-top: 1px solid #dfe4da; }
+.gallery-top > div { display: flex; gap: 17px; align-items: center; }
+.gallery-label, .gallery-title, .gallery-top-note { color: #77847a; font-size: .54rem; font-weight: 700; letter-spacing: .12em; }
+.gallery-label { color: #b18d50; font-family: Georgia, serif; }
+.custom-carousel { position: relative; overflow: hidden; background: #243b33; }
+.custom-carousel .carousel-inner { display: flex; transition: transform .45s ease; }
+.custom-carousel .carousel-item { position: relative; display: block; flex: 0 0 100%; width: 100%; height: clamp(310px, 48vw, 540px); overflow: hidden; }
+.carousel-item > img { width: 100%; height: 100%; object-fit: cover; }
+.slide-shade { position: absolute; inset: 0; background: linear-gradient(90deg, #0b1a16aa, transparent 80%), linear-gradient(0deg, #0a1814a8, transparent 55%); }
+.slide-caption { position: absolute; left: clamp(24px, 7vw, 78px); bottom: clamp(32px, 6vw, 66px); max-width: 520px; color: white; }
+.slide-caption > span { color: #e7cd98; font-size: .59rem; font-weight: 700; letter-spacing: .16em; }
+.slide-caption h2 { margin: 8px 0; font-family: "Playfair Display", Georgia, serif; font-size: clamp(2rem, 5vw, 3.9rem); font-weight: 500; line-height: 1.07; }
+.slide-caption p { margin: 0; color: #e0e5e1; font-size: .82rem; }
+.slide-index { position: absolute; right: clamp(22px, 5vw, 55px); bottom: 30px; color: white; font-family: Georgia, serif; font-size: 1.05rem; }
+.slide-index i { color: #d1d8d1; font-size: .72rem; font-style: normal; }
+.carousel-control-prev, .carousel-control-next { position: absolute; top: 50%; z-index: 2; display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid #ffffff9c; border-radius: 50%; color: white; background: #17251f61; font-size: 1.05rem; transform: translateY(-50%); cursor: pointer; }
+.carousel-control-prev { left: 18px; }.carousel-control-next { right: 18px; }
+.carousel-control-prev:hover, .carousel-control-next:hover { color: var(--ink); background: white; }
+.tabs-area { display: grid; grid-template-columns: 1.05fr .95fr; gap: 38px; padding-top: 22px; }
+.place-tabs { display: grid; align-content: start; border-bottom: 0; }
+.place-tabs .nav-link { display: flex; align-items: center; gap: 13px; padding: 11px 8px; border: 0; border-bottom: 1px solid #e1e5dd; border-radius: 0; color: #758077; background: transparent; font: inherit; font-size: .77rem; text-align: left; cursor: pointer; }
+.place-tabs .nav-link > span { color: #a5aaa2; font-family: Georgia, serif; font-size: .69rem; }
+.place-tabs .nav-link.active { color: var(--green); background: transparent; font-weight: 700; }
+.place-tabs .nav-link.active > span { color: #ba975d; }
+.tab-panel { padding: 5px 0; }
+.tab-kicker { color: #a3844f; font-size: .54rem; font-weight: 800; letter-spacing: .13em; }
+.tab-panel p { margin: 8px 0 14px; color: #68756b; font-size: .78rem; line-height: 1.8; }
+.tab-panel a { color: var(--green); font-size: .65rem; font-weight: 700; text-decoration: none; }
+.tab-panel a span { margin-left: 5px; }
+footer { display: flex; justify-content: space-between; padding-top: 17px; padding-bottom: 22px; border-top: 1px solid #e4e8df; color: var(--muted); font-size: .59rem; }
+@media (max-width: 700px) {
+  .site-header { min-height: 66px; }
+  .header-note { display: none; }
+  .intro { padding-top: 34px; }
+  .tabs-area { grid-template-columns: 1fr; gap: 15px; }
+  .place-tabs { grid-template-columns: 1fr; }
+  .custom-carousel .carousel-item { height: 390px; }
+  .slide-caption { right: 40px; }
+}
+@media (max-width: 440px) {
+  .gallery-top-note { display: none; }
+  .custom-carousel .carousel-item { height: 330px; }
+  .slide-caption > span { font-size: .5rem; }
+  .carousel-control-prev, .carousel-control-next { width: 34px; height: 34px; }
+  .carousel-control-prev { left: 9px; }.carousel-control-next { right: 9px; }
+  footer { flex-direction: column; gap: 5px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 5px 14px; background: #f4f6f7; font-family: Arial, sans-serif; }
+.site-header, body > footer { display: none; }
+.carousel-reference { width: min(100%, 705px); min-height: 365px; padding: 14px 25px 16px; border: 1px solid #d4dce0; border-radius: 6px; background: #f8f9fa; box-shadow: 0 4px 10px #10243a12; }
+.carousel-reference > h1 { margin: 0 0 12px; color: #0873ce; font: 700 23px Arial, sans-serif; text-align: center; }
+.reference-carousel { width: min(100%, 480px); margin: 0 auto; overflow: hidden; border-radius: 5px; background: #d7e0e4; box-shadow: 0 3px 8px #0000001a; }
+.reference-carousel .carousel-inner { display: flex; transition: transform .35s ease; }
+.reference-carousel .carousel-item { position: relative; display: block; flex: 0 0 100%; height: 198px; }
+.reference-carousel .carousel-item > img { width: 100%; height: 100%; object-fit: cover; }
+.slide-caption { position: absolute; inset: 42% 30% auto; display: grid; gap: 2px; padding: 6px; border-radius: 4px; color: white; background: #3d3d3dcc; font-size: 9px; text-align: center; }
+.slide-caption strong { font-weight: 500; }
+.reference-carousel .carousel-control-prev, .reference-carousel .carousel-control-next { top: auto; bottom: 9px; width: 21px; height: 22px; border: 0; border-radius: 5px; color: #66717b; background: #f4f6f7e8; font-size: 18px; line-height: 1; transform: none; }
+.reference-carousel .carousel-control-prev { left: 9px; }.reference-carousel .carousel-control-next { right: 9px; }
+.tab-demo { width: min(100%, 480px); margin: 18px auto 0; }
+.tab-demo .nav { justify-content: center; gap: 3px; }
+.tab-demo .nav-link { padding: 5px 10px; border: 0; border-radius: 15px; color: #59636e; background: transparent; font: 10px Arial, sans-serif; }
+.tab-demo .nav-link.active { color: white; background: #087ef5; }
+.tab-panel { min-height: 43px; margin-top: 10px; padding: 12px 13px; border: 1px solid #d5dade; border-radius: 5px; color: #37414a; background: white; box-shadow: 0 2px 4px #0000000b; font-size: 9px; line-height: 1.5; }
+@media (max-width: 520px) {
+  body { padding: 8px 9px; }
+  .carousel-reference { min-height: 0; padding: 13px 12px; }
+  .reference-carousel .carousel-item { height: 185px; }
+}
