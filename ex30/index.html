@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bảng điều khiển quản trị học phần Web.">
+  <title>Bảng điều khiển học phần Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="https://esm.sh/bootstrap@5.3.3?bundle"></script>
+</head>
+<body>
+  <main class="admin-frame">
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="#dashboard">CSE.TLU Admin</a>
+      <nav aria-label="Điều hướng quản trị">
+        <a class="active" href="#dashboard">Tổng quan</a>
+        <a href="#students">Sinh viên</a>
+        <a href="#chapters">Bài tập</a>
+        <a href="#reports">Báo cáo</a>
+      </nav>
+    </aside>
+    <section class="admin-main" id="dashboard">
+      <header class="admin-heading">
+        <h1>Bảng điều khiển học phần Web</h1>
+        <button class="add-task" type="button">+ Thêm bài tập</button>
+      </header>
+      <div class="admin-stats" id="students">
+        <article class="dash-stat"><span>Sinh viên</span><strong>128</strong><div class="stat-progress"><i class="blue-bar" style="width: 80%"></i></div></article>
+        <article class="dash-stat"><span>Đã nộp</span><strong class="green-text">96</strong><div class="stat-progress"><i class="green-bar" style="width: 80%"></i></div></article>
+        <article class="dash-stat"><span>Chưa nộp</span><strong class="yellow-text">32</strong><div class="stat-progress"><i class="yellow-bar" style="width: 32%"></i></div></article>
+        <article class="dash-stat"><span>Điểm TB</span><strong class="red-text">7.8</strong><div class="stat-progress"><i class="red-bar" style="width: 78%"></i></div></article>
+      </div>
+      <section class="chapter-panel" id="chapters">
+        <h2>Tiến độ theo chương</h2>
+        <div class="chapter-row"><span>Chương 1: HTML5 Cơ bản</span><span class="chapter-badge complete">Hoàn thành 100%</span></div>
+        <div class="chapter-row"><span>Chương 2: JavaScript DOM</span><span class="chapter-badge studying">Đang học 85%</span></div>
+        <div class="chapter-row"><span>Chương 3: CSS3 Hiện đại</span><span class="chapter-badge studying">Đang học 70%</span></div>
+        <div class="chapter-row"><span>Chương 4: Bootstrap 6</span><span class="chapter-badge new">Mới học 50%</span></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
