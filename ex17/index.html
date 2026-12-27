@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Đăng ký tài khoản</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <main class="trang">
+            <form class="the-dk" id="form-dang-ky" novalidate>
+                <header>
+                    <h1>Đăng ký tài khoản</h1>
+                    <p>Điền thông tin để tạo tài khoản mới.</p>
+                </header>
+
+                <div class="noi-dung-form">
+                    <div class="truong-form">
+                        <label for="ho-ten">Họ và tên</label>
+                        <input id="ho-ten" name="ho-ten" type="text" autocomplete="name" aria-describedby="tb-ho-ten">
+                        <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
+                    </div>
+
+                    <div class="truong-form">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="tb-email">
+                        <div class="tb" id="tb-email" aria-live="polite"></div>
+                    </div>
+
+                    <div class="truong-form">
+                        <label for="mat-khau">Mật khẩu</label>
+                        <input id="mat-khau" name="mat-khau" type="password" autocomplete="new-password" aria-describedby="tb-mat-khau">
+                        <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
+                    </div>
+
+                    <div class="truong-form">
+                        <label for="xac-nhan">Xác nhận mật khẩu</label>
+                        <input id="xac-nhan" name="xac-nhan" type="password" autocomplete="new-password" aria-describedby="tb-xac-nhan">
+                        <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
+                    </div>
+
+                    <p class="ket-qua-dang-ky" id="ket-qua-dang-ky" role="status"></p>
+                    <button type="submit">Đăng ký</button>
+                </div>
+            </form>
+        </main>
+    </body>
+</html>
