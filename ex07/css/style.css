@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    background-color: #eeeeee;
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.khung-km {
+    width: 860px;
+    background-color: #FFFFFF;
+    margin: 30px auto;
+    padding: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+header {
+    background-color:#c8102e;
+    color:#ffffff;
+    font-size:20px;
+    font-weight:bold;
+    padding:14px;
+    text-align:center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.dai-phu {
+    padding: 7px;
+    background-color: #fbe3e8;
+    color: #c8102e;
+    font-weight: 700;
+    text-align: center;
+}
+
+.than-bai {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 22px;
+    padding: 22px 24px;
+}
+
+.than-bai::before {
+    grid-column: 2;
+    grid-row: 1;
+    background-color: #e0e0e0;
+    content: "";
+}
+
+.cot-trai {
+    grid-column: 1;
+}
+
+.cot-phai {
+    grid-column: 3;
+}
+
+.anh-sp {
+    float: right;
+    width: 180px;
+    max-width: 55%;
+    height: auto;
+    margin: 0 0 10px 16px;
+}
+
+.than-bai h2 {
+    margin: 0 0 10px;
+    color: #c8102e;
+    font-size: 18px;
+}
+
+.than-bai h2::before {
+    margin-right: 8px;
+    color: #c8102e;
+    content: "□";
+}
+
+.than-bai h3 {
+    margin: 18px 0 6px;
+    font-size: 16px;
+}
+
+.than-bai p {
+    margin: 0 0 14px;
+}
+
+.than-bai ol {
+    margin: 0 0 16px;
+    padding-left: 24px;
+}
+
+.than-bai li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    .khung-km {
+        margin: 12px auto;
+    }
+
+    .than-bai {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        padding: 20px 16px;
+    }
+
+    .than-bai::before {
+        grid-column: 1;
+        grid-row: 2;
+        height: 1px;
+    }
+
+    .cot-trai {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .cot-phai {
+        grid-column: 1;
+        grid-row: 3;
+    }
+}
