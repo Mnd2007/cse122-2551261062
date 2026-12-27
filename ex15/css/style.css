@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    margin: 0;
+    padding: 20px;
+    background: radial-gradient(circle at top, #334155, #0f172a 70%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+    width: min(320px, 100%);
+    padding: 16px;
+    border-radius: 16px;
+    background-color: #111827;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    display: flex;
+    min-height: 104px;
+    flex-direction: column;
+    justify-content: end;
+    overflow: hidden;
+    margin-bottom: 14px;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #022c22;
+    color: #4ade80;
+    font-family: "Courier New", monospace;
+    text-align: right;
+}
+
+.phep-tinh {
+    min-height: 24px;
+    overflow-wrap: anywhere;
+    color: #86efac;
+    font-size: 16px;
+}
+
+.ket-qua {
+    display: block;
+    overflow-wrap: anywhere;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.luoi-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.luoi-phim button {
+    min-height: 50px;
+    border: 0;
+    border-radius: 8px;
+    color: #ffffff;
+    font: inherit;
+    font-size: 20px;
+    cursor: pointer;
+    transition: filter 120ms ease, transform 120ms ease;
+}
+
+.luoi-phim button:hover {
+    filter: brightness(1.15);
+}
+
+.luoi-phim button:active {
+    transform: scale(0.96);
+}
+
+.so {
+    background-color: #25313f;
+}
+
+.op {
+    background-color: #0d6efd;
+}
+
+.xoa {
+    background-color: #dc2626;
+}
+
+.bang {
+    background-color: #16a34a;
+}
+
+.rong {
+    grid-column: span 2;
+}
+
+.huong-dan {
+    margin: 12px 0 0;
+    color: #cbd5e1;
+    font-size: 12px;
+    text-align: center;
+}
