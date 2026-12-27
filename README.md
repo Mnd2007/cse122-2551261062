@@ -16,7 +16,7 @@ Repository lưu trữ gồm các bài tập môn CSE122, sắp xếp từ HTML/C
 | [ex06](ex06/README.md) | Các món ngon Hà Nội |
 | [ex07](ex07/README.md) | Chương trình khuyến mãi Double Rich |
 | [ex08](ex08/README.md) | Chuyên mục “Ai? Cái gì? Ở đâu?” |
-| [ex09](ex09/README.md) | Hồ sơ cá nhân |
+
 | [ex10](ex10/README.md) | Liên hệ với chúng tôi |
 | [ex11](ex11/README.md) | Thư viện ảnh danh thắng Việt Nam |
 
