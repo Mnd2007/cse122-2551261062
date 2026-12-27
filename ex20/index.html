@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phòng thí nghiệm hiệu ứng ảnh CSS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="lab" id="dau-trang">
+    <section class="filter-lab" aria-label="Thử nghiệm hiệu ứng ảnh">
+      <div class="photo-card"><div class="rose-label"><img src="images/Rose.gif" alt=""><span>Hoa hồng</span></div><h1>Special For You</h1></div>
+      <div class="filter-buttons" role="group" aria-label="Chọn hiệu ứng ảnh">
+        <button type="button" class="effect-option active" data-effect="gray">Gray</button>
+        <button type="button" class="effect-option" data-effect="xray">Xray</button>
+        <button type="button" class="effect-option" data-effect="invert">Invert</button>
+        <button type="button" class="effect-option" data-effect="fliph">FlipH</button>
+        <button type="button" class="effect-option" data-effect="flipv">FlipV</button>
+        <button type="button" class="effect-option" data-effect="glow">Glow</button>
+        <button type="button" class="effect-option" data-effect="shadow">Shadow</button>
+        <button type="button" class="effect-option" data-effect="bold-shadow">Bold Shadow</button>
+        <button type="button" class="effect-option" data-effect="drop-shadow">DropShadow</button>
+        <button type="button" class="effect-option" data-effect="blur">Blur</button>
+        <button type="button" class="effect-option" data-effect="wave">Wave</button>
+        <button type="button" class="effect-option" data-effect="mask">Mask</button>
+        <button type="button" class="effect-option" data-effect="alpha">Alpha</button>
+      </div>
+    </section>
+  </main>
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <filter id="wave-filter"><feTurbulence type="fractalNoise" baseFrequency=".012 .035" numOctaves="2" seed="8" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="10" xChannelSelector="R" yChannelSelector="G"/></filter>
+  </svg>
+</body>
+</html>
